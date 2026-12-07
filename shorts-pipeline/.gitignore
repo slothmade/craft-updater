@@ -1,5 +1,0 @@
-voices/
-output/*/video.mp4
-output/*/_tmp/
-__pycache__/
-.env
