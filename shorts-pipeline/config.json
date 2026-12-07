@@ -1,0 +1,46 @@
+{
+  "channel_name": "Warum eigentlich so?",
+  "language": "de",
+  "niche": "Normen, Maße und Formate des Alltags – und die Geschichte dahinter",
+
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "max_seconds": 59,
+    "ai_label": "KI-generiert · Stimme & Grafik",
+    "accent_color": "#F2B134",
+    "background_top": "#14161C",
+    "background_bottom": "#232838"
+  },
+
+  "voice": {
+    "provider": "piper",
+    "piper_model": "voices/kerstin/de-kerstin-low.onnx",
+    "piper_length_scale": 1.0,
+    "elevenlabs_voice_id": "",
+    "elevenlabs_model": "eleven_multilingual_v2",
+    "pause_between_segments": 0.25
+  },
+
+  "compliance": {
+    "min_sources": 2,
+    "blocked_topics": [
+      "Gesundheit", "Medizin", "Diagnose", "Therapie", "Abnehmen", "Diät",
+      "Finanzberatung", "Aktie", "Krypto", "Investment", "Rendite",
+      "Wahl", "Partei", "Politiker", "Recht", "Anwalt"
+    ],
+    "require_human_approval": true
+  },
+
+  "upload": {
+    "youtube": {
+      "enabled": false,
+      "privacy_status": "private",
+      "category_id": "27",
+      "contains_synthetic_media": true,
+      "made_for_kids": false
+    },
+    "max_uploads_per_day": 1
+  }
+}

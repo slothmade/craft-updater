@@ -1,0 +1,30 @@
+{
+  "id": "europalette",
+  "series": "Logistik-Normen",
+  "title": "Warum misst die Europalette genau 1200 × 800 mm?",
+  "description": "Die Europalette wurde nicht für Lkw erfunden, sondern für die Eisenbahn – und ist heute einer der größten Tauschpools der Welt.",
+  "segments": [
+    {"text": "Sie steht in jedem Lager Europas, aber kaum jemand kennt ihre Geschichte.",
+     "visual": {"type": "big", "headline": "EUR-Palette", "sub": "die unbekannte Heldin"}},
+    {"text": "Zwölfhundert mal achthundert Millimeter, dazu 144 Millimeter hoch.",
+     "visual": {"type": "big", "headline": "1200 × 800", "sub": "× 144 mm Höhe"}},
+    {"text": "Erfunden wurde sie nicht für Lkw, sondern für die Eisenbahn. 1961 einigten sich Europas Bahnen auf ein gemeinsames Maß.",
+     "visual": {"type": "big", "headline": "1961", "sub": "Europäischer Palettenpool der Bahnen"}},
+    {"text": "Der Clou: Paletten werden getauscht. Wer eine volle bekommt, gibt eine leere zurück.",
+     "visual": {"type": "big", "headline": "1 gegen 1", "sub": "Tauschen statt kaufen"}},
+    {"text": "Heute sind schätzungsweise 350 bis 500 Millionen davon unterwegs.",
+     "visual": {"type": "big", "headline": "~500 Mio.", "sub": "Paletten im Umlauf (Schätzung)"}}
+  ],
+  "fact_check": [
+    {"claim": "Maße 1200 × 800 × 144 mm", "source": "Wikipedia EUR-pallet / UIC"},
+    {"claim": "1961 Abkommen der Bahnen (UIC), Europäischer Palettenpool", "source": "UIC News 2011, UIC 2021"},
+    {"claim": "Tauschprinzip im Pool", "source": "UIC News 2011"},
+    {"claim": "350–500 Mio. im Umlauf (Schätzung)", "source": "Wikipedia EUR-pallet"}
+  ],
+  "sources": [
+    {"title": "UIC – The EUR pallet", "url": "https://www.uic.org/com/enews/nr/233/article/the-eur-pallet-manufactured-in"},
+    {"title": "UIC – The Europallet is 60", "url": "https://img0.uic.org/com/enews/article/an-unsung-hero-is-celebrating-a-birthday-the-original-the-europallet-is-60"},
+    {"title": "Wikipedia – EUR-pallet", "url": "https://en.wikipedia.org/wiki/EUR-pallet"}
+  ],
+  "hashtags": ["Europalette", "Logistik", "Normen", "Alltagswissen", "WarumEigentlich"]
+}

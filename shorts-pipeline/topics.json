@@ -1,0 +1,40 @@
+{
+  "_info": "Themen-Serien. Serien mit guten Zahlen bekommen mehr neue Folgen, schwache werden pausiert (siehe make_short.py next).",
+  "series": [
+    {
+      "name": "Papier & Formate",
+      "status": "aktiv",
+      "topics": [
+        {"id": "din-a4", "idea": "Warum DIN A4 genau 210 x 297 mm ist (Wurzel 2)", "done": true},
+        {"id": "briefumschlag-c", "idea": "Warum C-Umschläge genau um A-Papier passen", "done": false},
+        {"id": "us-letter", "idea": "Warum die USA kein A4 benutzen (Letter-Format)", "done": false}
+      ]
+    },
+    {
+      "name": "Logistik-Normen",
+      "status": "aktiv",
+      "topics": [
+        {"id": "europalette", "idea": "Warum die Europalette 1200 x 800 mm misst", "done": true},
+        {"id": "container-feet", "idea": "Warum Schiffscontainer in Fuß gemessen werden (TEU)", "done": false},
+        {"id": "spurweite", "idea": "Woher die Normalspur 1435 mm kommt", "done": false}
+      ]
+    },
+    {
+      "name": "Karten & Plastik",
+      "status": "aktiv",
+      "topics": [
+        {"id": "kartenformat", "idea": "Warum fast alle Karten 85,60 x 53,98 mm groß sind", "done": true},
+        {"id": "sim-karten", "idea": "Warum SIM-Karten immer kleiner wurden", "done": false}
+      ]
+    },
+    {
+      "name": "Alte Maßeinheiten",
+      "status": "aktiv",
+      "topics": [
+        {"id": "elle", "idea": "Warum jede Stadt ihre eigene Elle hatte", "done": false},
+        {"id": "zoll-bildschirm", "idea": "Warum Bildschirme bis heute in Zoll gemessen werden", "done": false},
+        {"id": "pferdestaerke", "idea": "Wie stark ist eine Pferdestärke wirklich?", "done": false}
+      ]
+    }
+  ]
+}

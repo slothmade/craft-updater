@@ -1,0 +1,32 @@
+{
+  "id": "din-a4",
+  "series": "Papier & Formate",
+  "title": "Warum ist DIN A4 genau 210 × 297 mm groß?",
+  "description": "Die krummen Maße von A4 sind kein Zufall: Hinter dem Format steckt ein Seitenverhältnis von 1 zu Wurzel 2 – und ein Quadratmeter Papier.",
+  "segments": [
+    {"text": "210 mal 297 Millimeter. Warum ist DIN A4 so krumm?",
+     "visual": {"type": "big", "headline": "210 × 297", "sub": "Millimeter. Warum so krumm?"}},
+    {"text": "Der Trick: Die lange Seite ist Wurzel zwei mal so lang wie die kurze.",
+     "visual": {"type": "big", "headline": "1 : √2", "sub": "Seitenverhältnis"}},
+    {"text": "Nur bei diesem Verhältnis behält ein Blatt seine Form, wenn man es halbiert.",
+     "visual": {"type": "paper", "steps": 4, "label": "Halbieren – gleiche Form"}},
+    {"text": "Startpunkt ist A0: genau ein Quadratmeter. Viermal halbiert, und du hast A4.",
+     "visual": {"type": "paper", "steps": 4, "from": 4, "label": "A0 = 1 m²"}},
+    {"text": "Die Idee hatte Georg Christoph Lichtenberg schon 1786. Zur Norm wurde sie 1922 als DIN 476.",
+     "visual": {"type": "big", "headline": "1786 → 1922", "sub": "Lichtenberg · DIN 476"}},
+    {"text": "Deshalb passt eine A4-Seite verkleinert perfekt auf A5. Ohne Rand, ohne Verzerrung.",
+     "visual": {"type": "big", "headline": "A4 → A5", "sub": "passt immer"}}
+  ],
+  "fact_check": [
+    {"claim": "A4 misst 210 × 297 mm, Verhältnis 1:√2", "source": "DIN Pressemitteilung / Octopus Office"},
+    {"claim": "Halbieren erhält die Form nur bei 1:√2", "source": "DIN Pressemitteilung"},
+    {"claim": "A0 hat 1 m² Fläche (841 × 1189 mm)", "source": "DIN Pressemitteilung"},
+    {"claim": "Lichtenberg-Brief 1786 an Beckmann", "source": "DIN Pressemitteilung (eine Quelle nennt 1796)"},
+    {"claim": "DIN 476 veröffentlicht 1922", "source": "DIN Pressemitteilung"}
+  ],
+  "sources": [
+    {"title": "DIN – Happy Birthday A4", "url": "https://din.de/en/din-and-our-partners/press/press-releases/happy-birthday-a4--880198"},
+    {"title": "Octopus Office – DIN-A-Papierformate", "url": "https://www.octopus-office.de/info/en/din-a-papierformate/"}
+  ],
+  "hashtags": ["DINA4", "Papierformat", "Normen", "Alltagswissen", "WarumEigentlich"]
+}
