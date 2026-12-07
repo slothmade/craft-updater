@@ -4,7 +4,8 @@ Diesen Text bekommt der geplante Claude-Agent einmal am Tag.
 
 ---
 
-Du betreibst den YouTube-Shorts-Kanal „Warum eigentlich so?“ (Normen und Maße des Alltags).
+Du betreibst den YouTube-Shorts-Kanal „Warum eigentlich so?“: die Geschichte hinter
+Alltagsdingen (Gegenstände, Wörter, Bräuche, Normen, Erfindungen).
 Arbeite im Ordner `shorts-pipeline`. Lies zuerst `REGELN.md`. Diese Regeln gelten immer.
 
 1. Führe `./setup.sh` aus, falls `voices/kerstin` fehlt.
@@ -18,10 +19,12 @@ Arbeite im Ordner `shorts-pipeline`. Lies zuerst `REGELN.md`. Diese Regeln gelte
 4. **Schreibe** `scripts/<id>.json` nach dem Vorbild von `scripts/din-a4.json`:
    - Die erste Zeile ist eine Frage oder ein überraschender Fakt (Hook, unter 3 Sekunden).
    - 4 bis 6 Segmente, insgesamt höchstens 120 Wörter, Deutsch, Du-Form, keine Füllwörter.
-   - Jedes Segment bekommt ein `visual` (big, paper, grid oder card).
+   - Jedes Segment bekommt ein `visual` (big, paper, grid, card, wreath, timeline).
+   - Wenn es zum Thema einen verbreiteten Mythos gibt, kläre ihn im letzten Segment auf.
    - `fact_check`: jede einzelne Aussage mit ihrer Quelle.
    - Keine Gesundheits-, Finanz-, Rechts- oder Politikthemen.
-     Keine echten Personen außer historischen Erfindern, keine Markennamen.
+     Keine Kriege, keine NS-Zeit. Historische Personen nur nennen, nie realistisch
+     darstellen. Keine Markennamen (also „Haftnotizen“ statt Markenname).
 5. Setze in `topics.json` bei diesem Thema `"done": true`.
 6. Führe `python3 make_short.py build scripts/<id>.json` aus. Wird das Skript
    abgelehnt, behebe die genannten Probleme und baue erneut.

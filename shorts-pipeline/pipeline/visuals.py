@@ -276,3 +276,67 @@ class Renderer:
         centered(d, ly + 26, dims, font("black", 54), WHITE, W, stroke=6)
         if v.get("label"):
             centered(d, ly + 116, v["label"], font("black", 52), self.accent, W, stroke=5)
+
+    def _v_wreath(self, d, v, k, p):
+        """Wheel/wreath with candles that light up one after another."""
+        W, H = self.W, self.H
+        n = v.get("candles", 23)
+        big = set(v.get("big", []))           # indices of the large candles
+        lit = v.get("lit_from", 0) + int(clamp(p * 1.3) * (n - v.get("lit_from", 0)))
+        cx, cy, R = W / 2, H * 0.30, 330 * (0.75 + 0.25 * k)
+        # wheel: rim + spokes (+ optional greenery)
+        green = v.get("green", False)
+        rim = (70, 150, 90) if green else (150, 100, 60)
+        d.ellipse((cx - R + 12, cy - R * 0.55 + 12, cx + R + 12, cy + R * 0.55 + 12), fill=INK)
+        d.ellipse((cx - R, cy - R * 0.55, cx + R, cy + R * 0.55), fill=rim, outline=INK, width=8)
+        d.ellipse((cx - R + 55, cy - R * 0.55 + 38, cx + R - 55, cy + R * 0.55 - 38),
+                  fill=self.bg.getpixel((int(cx), int(cy))), outline=INK, width=6)
+        if not green:
+            for a in range(0, 180, 30):
+                r = math.radians(a)
+                d.line((cx - math.cos(r) * (R - 55), cy - math.sin(r) * (R * 0.55 - 38),
+                        cx + math.cos(r) * (R - 55), cy + math.sin(r) * (R * 0.55 - 38)),
+                       fill=INK, width=8)
+            d.ellipse((cx - 30, cy - 20, cx + 30, cy + 20), fill=rim, outline=INK, width=6)
+        # candles, drawn back-to-front
+        pos = []
+        for i in range(n):
+            ang = math.pi / 2 + 2 * math.pi * i / n
+            pos.append((math.sin(ang) * 1, i, cx + math.cos(ang) * (R - 28),
+                        cy + math.sin(ang) * (R * 0.55 - 20)))
+        for _, i, x, y in sorted(pos):
+            is_big = i in big
+            w, h = (26, 120) if is_big else (16, 75)
+            col = WHITE if (is_big or not v.get("colors")) else self.third
+            if v.get("colors") is False:
+                col = WHITE
+            d.rounded_rectangle((x - w / 2, y - h, x + w / 2, y), radius=6, fill=col,
+                                outline=INK, width=4)
+            if i < lit:
+                fl = 1 + 0.15 * math.sin(p * 40 + i)
+                d.ellipse((x - 9 * fl, y - h - 34 * fl, x + 9 * fl, y - h - 2),
+                          fill=self.accent, outline=INK, width=3)
+        if v.get("label"):
+            centered(d, cy + R * 0.55 + 50, v["label"], font("black", 56), WHITE, W, stroke=5)
+
+    def _v_timeline(self, d, v, k, p):
+        """Vertical timeline; the active event pops."""
+        W, H = self.W, self.H
+        ev = v.get("events", [])
+        act = v.get("active", len(ev) - 1)
+        x = W * 0.17
+        top = H * 0.14
+        step = min(300, (H * 0.42) / max(len(ev) - 1, 1))
+        d.line((x, top, x, top + step * (len(ev) - 1)), fill=INK, width=10)
+        for i, (year, text) in enumerate(ev):
+            y = top + i * step
+            on = i == act
+            r = (48 if on else 32) * (k if on else 1)
+            d.ellipse((x - r, y - r, x + r, y + r), fill=self.accent if on else WHITE,
+                      outline=INK, width=6)
+            fy = font("black", 100 if on else 76)
+            outlined(d, (x + 80, y - fy.size * 0.95), year, fy,
+                     self.accent if on else WHITE, 8 if on else 6)
+            fx = fit_font(d, text, "bold", 52, int(W - x - 140))
+            for j, line in enumerate(wrap(d, text, fx, int(W - x - 140))):
+                d.text((x + 84, y + 22 + j * fx.size * 1.2), line, font=fx, fill=INK)

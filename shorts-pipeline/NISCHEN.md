@@ -3,14 +3,25 @@
 Kriterien: echter Mehrwert, überprüfbare Fakten, keine Gesichter nötig, nicht
 Finanzen, Gesundheit, Recht oder Politik, und genug Stoff für mehr als 50 Folgen.
 
-## ⭐ Gewählt für den Start: „Warum eigentlich so?“, Normen und Maße des Alltags
-Warum ist A4 so groß? Warum misst die Europalette 1200 × 800 mm? Warum hat jede
-Karte dasselbe Format?
-- **Warum gut:** Jeder kennt die Dinge, kaum jemand die Geschichte. Die Fakten
-  sind leicht zu belegen (Normen, Wikipedia, Normungsinstitute). Die Grafiken
-  lassen sich komplett selbst zeichnen. Kaum Konkurrenz auf Deutsch.
-- **Serien:** Papier & Formate, Logistik, Karten, alte Maßeinheiten, Stecker &
-  Kabel, Verkehrszeichen, Schrauben & Gewinde.
+## ⭐ Gewählt: „Warum eigentlich so?“, die Geschichte hinter Alltagsdingen
+Geschichtsfakten zu allem Möglichen, aber immer über etwas, das jeder kennt:
+Gegenstände, Wörter, Bräuche, Normen, Erfindungen.
+
+**Warum nicht einfach „Geschichtsfakten“?** Allgemeine Geschichts-Shorts gibt es
+massenhaft. Fachseiten sagen klar: zu breit, und Listen mit Fakten sind gesättigt.
+Was funktioniert, ist ein enger Blickwinkel mit festem Format.
+Unser Blickwinkel: **Du kennst es, aber nicht seine Geschichte.** Unser Format:
+Hook-Frage → Ursprung → Wendepunkt → überraschendes Detail → „Mythos oder belegt?“
+
+**Serien** (`topics.json`): Normen & Maße · Bräuche & Feste · Alltagsgegenstände ·
+Wörter & Redewendungen · Erfindungen aus Versehen
+
+**Unser Markenzeichen:** Wir sagen offen, was **nicht** belegt ist (siehe
+Adventskranz: rote und weiße Kerzen = nicht belegt). Das hebt uns vom KI-Müll ab.
+
+**Bewusst weggelassen:** Kriege, NS-Zeit, Völkermord, Politik. YouTube schränkt
+dort Werbung ein, das Fehlerrisiko ist hoch, und KI-Inhalte zu diesen Themen
+stehen unter besonderer Beobachtung.
 
 ## Weitere Nischen (für später oder als zweiter Kanal)
 

@@ -29,6 +29,16 @@ Unsicherheit eine Anwältin oder einen Anwalt fragen.
 - Höchstens **1 Upload pro Tag** (einstellbar). Qualität geht vor Menge.
 - Gleiches Design, aber jedes Mal ein anderes Thema und eigene Grafiken.
 
+## 2b. Besondere Regeln für Geschichte
+
+- **Keine realistischen Bilder echter historischer Personen.** Sie nennen ist okay,
+  aber nicht „nachbauen“. Ein realistisches KI-Bild einer echten Person wäre ein
+  Deepfake mit Kennzeichnungspflicht. Unser Cartoon-Stil vermeidet das ganz.
+- **Legenden als Legenden kennzeichnen.** Viele „Fakten“ zur Herkunft von Dingen
+  sind Mythen. Bei unklarer Quellenlage sagen wir das im Video.
+- **Gesperrte Themen:** Krieg, NS-Zeit, Völkermord, Terror, Sklaverei. Hier ist das
+  Risiko für Fehler, eingeschränkte Monetarisierung und Missbrauch zu hoch.
+
 ## 3. Urheberrecht
 
 - **Musik:** keine fremde Musik. GEMA-pflichtige Songs führen zu Sperren.
