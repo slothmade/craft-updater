@@ -1,6 +1,6 @@
 # Freigabe: Warum ist DIN A4 genau 210 × 297 mm groß?
 
-Dauer: 38.8 s · Datei: `video.mp4`
+Dauer: 41.6 s · Datei: `video.mp4`
 
 ## Bitte prüfen (ca. 2 Minuten)
 - [ ] Video angesehen, Stimme verständlich, nichts Seltsames

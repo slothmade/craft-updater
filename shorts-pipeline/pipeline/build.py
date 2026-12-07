@@ -44,6 +44,21 @@ def concat_wavs(parts: list[Path], pause: float, out: Path) -> None:
                 o.writeframes(silence)
 
 
+def mouth_envelope(wav_path: Path, fps: int, n_frames: int) -> list[float]:
+    """Loudness per video frame (0..1) – drives the mascot's mouth."""
+    import numpy as np
+    with wave.open(str(wav_path), "rb") as w:
+        rate = w.getframerate()
+        data = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32)
+    hop = rate / fps
+    env = []
+    for i in range(n_frames):
+        chunk = data[int(i * hop):int((i + 1) * hop)]
+        env.append(float(np.sqrt(np.mean(chunk ** 2))) if len(chunk) else 0.0)
+    peak = max(np.percentile(env, 95), 1.0) if env else 1.0
+    return [min(1.0, e / peak) for e in env]
+
+
 def build(script_path: Path) -> Path:
     cfg = load_config()
     script = json.loads(script_path.read_text(encoding="utf-8"))
@@ -86,13 +101,15 @@ def build(script_path: Path) -> Path:
          "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{v['width']}x{v['height']}",
          "-r", str(v["fps"]), "-i", "-",
          "-i", str(voice),
-         "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,apad",
+         "-af", (cfg["voice"].get("audio_filter", "") + "," if cfg["voice"].get("audio_filter") else "")
+         + "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,apad",
          "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
          str(video)],
         stdin=subprocess.PIPE,
     )
     n_frames = int(total * v["fps"])
+    mouth = mouth_envelope(voice, v["fps"], n_frames)
     for f in range(n_frames):
         ft = f / v["fps"]
         idx = 0
@@ -102,7 +119,7 @@ def build(script_path: Path) -> Path:
         start, dur, seg = timeline[idx]
         cap = next((c for a, b, c in captions if a <= ft < b), "")
         img = r.frame(ft, total, seg, ft - start, dur + pause, cap,
-                      is_last=idx == len(timeline) - 1)
+                      is_last=idx == len(timeline) - 1, mouth=mouth[f])
         ff.stdin.write(img.tobytes())
     ff.stdin.close()
     if ff.wait() != 0:

@@ -1,6 +1,6 @@
 # Freigabe: Warum misst die Europalette genau 1200 × 800 mm?
 
-Dauer: 32.0 s · Datei: `video.mp4`
+Dauer: 33.6 s · Datei: `video.mp4`
 
 ## Bitte prüfen (ca. 2 Minuten)
 - [ ] Video angesehen, Stimme verständlich, nichts Seltsames

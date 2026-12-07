@@ -1,6 +1,6 @@
 # Freigabe: Warum sind fast alle Karten 85,60 × 53,98 mm groß?
 
-Dauer: 36.8 s · Datei: `video.mp4`
+Dauer: 38.7 s · Datei: `video.mp4`
 
 ## Bitte prüfen (ca. 2 Minuten)
 - [ ] Video angesehen, Stimme verständlich, nichts Seltsames

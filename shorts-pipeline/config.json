@@ -2,37 +2,54 @@
   "channel_name": "Warum eigentlich so?",
   "language": "de",
   "niche": "Normen, Maße und Formate des Alltags – und die Geschichte dahinter",
-
   "video": {
     "width": 1080,
     "height": 1920,
     "fps": 30,
     "max_seconds": 59,
     "ai_label": "KI-generiert · Stimme & Grafik",
-    "accent_color": "#F2B134",
-    "background_top": "#14161C",
-    "background_bottom": "#232838"
+    "accent_color": "#FFC83D",
+    "background_top": "#BDE7F2",
+    "background_bottom": "#FFE9C7",
+    "style": "cartoon",
+    "second_color": "#2BB3A3",
+    "third_color": "#FF6B4A"
   },
-
   "voice": {
     "provider": "piper",
     "piper_model": "voices/kerstin/de-kerstin-low.onnx",
-    "piper_length_scale": 1.0,
+    "piper_length_scale": 1.15,
+    "piper_noise_scale": 0.45,
+    "piper_noise_w": 0.5,
+    "google_voice": "de-DE-Chirp3-HD-Charon",
+    "google_speaking_rate": 0.95,
     "elevenlabs_voice_id": "",
     "elevenlabs_model": "eleven_multilingual_v2",
-    "pause_between_segments": 0.25
+    "pause_between_segments": 0.35,
+    "audio_filter": "highpass=f=70,lowpass=f=6500,equalizer=f=2800:t=q:w=1.4:g=-4,equalizer=f=180:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,aecho=0.85:0.4:18:0.08"
   },
-
   "compliance": {
     "min_sources": 2,
     "blocked_topics": [
-      "Gesundheit", "Medizin", "Diagnose", "Therapie", "Abnehmen", "Diät",
-      "Finanzberatung", "Aktie", "Krypto", "Investment", "Rendite",
-      "Wahl", "Partei", "Politiker", "Recht", "Anwalt"
+      "Gesundheit",
+      "Medizin",
+      "Diagnose",
+      "Therapie",
+      "Abnehmen",
+      "Diät",
+      "Finanzberatung",
+      "Aktie",
+      "Krypto",
+      "Investment",
+      "Rendite",
+      "Wahl",
+      "Partei",
+      "Politiker",
+      "Recht",
+      "Anwalt"
     ],
     "require_human_approval": true
   },
-
   "upload": {
     "youtube": {
       "enabled": false,
